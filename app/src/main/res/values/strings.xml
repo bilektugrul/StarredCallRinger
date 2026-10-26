@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Starred Call Ringer</string>
+    <string name="description">Rahatsız Etmeyin açıkken yıldızlı kişilerden gelen WhatsApp aramaları çalar. Aşağıdaki üç izin gereklidir.</string>
+    <string name="notification_access">Bildirim erişimi</string>
+    <string name="dnd_access">Rahatsız Etmeyin erişimi</string>
+    <string name="contacts_permission">Kişiler izni</string>
+    <string name="status">%1$s: %2$s</string>
+    <string name="granted">Verildi</string>
+    <string name="not_granted">Verilmedi</string>
+    <string name="grant">İzin ver</string>
+</resources>
